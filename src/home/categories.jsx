@@ -1,5 +1,4 @@
 import React from 'react'
-
 import tshirt from "../assets/tshirt.png"
 import shoes from "../assets/shoes.png"
 import jeans from "../assets/jeans.png"
@@ -12,7 +11,7 @@ const CategoriesComp = () => {
     return (
         <div style={{
             display: 'flex', alignItems:'center',
-            justifyContent:'center', margin: '40px 0'
+            justifyContent:'center'
         }}>
             <MainContainer>
                 <Viewcategory>

@@ -61,7 +61,7 @@ export const Secondnav = styled.div`
 
 export const Shoppingcartt = styled.div`
     display: flex;
-    width: 1000px;
+    width: 50%;
     justify-content: space-between;
     align-content: center;
     span{

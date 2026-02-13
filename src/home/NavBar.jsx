@@ -1,9 +1,7 @@
 import React from 'react'
 import { Firstnav, MainComp, Navbar, Pinko, PinkoButtno, Psale, Secondnav, Shoppingcart, Shoppingcartt, Span, Spans, Upnav } from '../styles/Home-comp-style'
-import NearMeIcon from '@mui/icons-material/NearMe';
+
 import AccessTimeIcon from '@mui/icons-material/AccessTime';
-import LanguageIcon from '@mui/icons-material/Language';
-import PaidIcon from '@mui/icons-material/Paid';
 import MenuIcon from '@mui/icons-material/Menu';
 import ShoppingCartIcon from '@mui/icons-material/ShoppingCart';
 import FavoriteBorderIcon from '@mui/icons-material/FavoriteBorder';
@@ -11,6 +9,10 @@ import LoginIcon from '@mui/icons-material/Login';
 import SearchIcon from '@mui/icons-material/Search';
 import trendywoman from '../assets/trendywoman.png'
 import { Link } from 'react-router-dom';
+import PopoverPopupState from './location';
+import LanguagepopUp from './language';
+import { Currencyy } from '../styles/categories';
+import Currency from './Currency';
 
 const NavBarcomp = () => {
     return (
@@ -19,12 +21,12 @@ const NavBarcomp = () => {
 
                 <Upnav>
                     <div>
-                        <Span><NearMeIcon />Shipping location- </Span>
+                        <Span><PopoverPopupState/> </Span>
                     </div>
                     <Spans>
                         <Span><AccessTimeIcon />How we are doing now</Span>
-                        <Span><LanguageIcon />English</Span>
-                        <Span><PaidIcon />USD</Span>
+                        <Span><LanguagepopUp/></Span>
+                        <Span><Currency/></Span>
                     </Spans>
                 </Upnav>
 
